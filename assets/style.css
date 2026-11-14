@@ -321,3 +321,6 @@ body.menu-open { overflow: hidden; }
   .js .site-head nav:not(.open) { display: none; }
   html:not(.js) .site-head .wrap { flex-wrap: wrap; height: auto; padding-block: 10px; }
 }
+/* post-launch (qa release report): home bio lede escaped the ≤760px left rule; ko pull quotes gap when justified */
+@media (max-width: 760px) { .about .bio p, .about .bio .lede { text-align: left !important; } }
+.pq p { text-align: left !important; }
